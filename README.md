@@ -7,7 +7,7 @@ This application simulates three allocation control approaches: **First-Come Fir
 ---
 
 ## Problem Overview
-During a *flash-crowd* event, a massive number of concurrent users (DASH/HLS clients) selfishly request video streams at the highest available resolution (e.g., 4K). If the edge server remains passive or uses naïve scheduling heuristics (like FCFS or localized Greedy), users arriving later in the queue will suffer from packet drops, leading to severe buffering loops (*stalls*).
+During a *flash-crowd* event, a massive number of concurrent users (DASH/HLS clients) selfishly request video streams at the highest available resolution (e.g., 4K). If the edge server remains passive or uses naive scheduling heuristics (like FCFS or localized Greedy), users arriving later in the queue will suffer from packet drops, leading to severe buffering loops (*stalls*).
 
 This project demonstrates that transforming the edge node into a centralized orchestrator using the **MCKP** mathematical model optimizes the *global Quality of Experience* (QoE) across the entire user base without triggering network saturation or server collapse.
 
